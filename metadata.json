@@ -1,0 +1,8 @@
+{
+  "name": "CleanConnect",
+  "description": "Connecting donors to cleaners for paid area cleanups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
